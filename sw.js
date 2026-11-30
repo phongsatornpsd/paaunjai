@@ -1,5 +1,5 @@
 // แคชไฟล์หน้าเว็บและรูป เพื่อให้เปิดเร็วขึ้น (ข้อมูลจาก Supabase ไม่ถูกแคช)
-const V = 'paaunjai-v1';
+const V = 'paaunjai-v2';
 self.addEventListener('install', e => { self.skipWaiting(); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
